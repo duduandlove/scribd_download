@@ -44,7 +44,8 @@ python3 scribd_downloader.py https://www.scribd.com/document/912767343 --output-
 ### 1. 克隆或下载本项目
 
 ```bash
-cd 网站下载
+git clone https://github.com/duduandlove/scribd_download.git
+cd scribd_download
 ```
 
 ### 2. 安装 Python 依赖
